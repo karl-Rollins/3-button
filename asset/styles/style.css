@@ -39,6 +39,11 @@ button {
   color: #fff;
 }
 
+.btn4 {
+  background-color: #a6c355;
+  color: #fff;
+}
+
 .btn {
   display: flex;
   text-align: center;
